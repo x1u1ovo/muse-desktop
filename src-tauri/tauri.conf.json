@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Muse",
+  "version": "0.1.0",
+  "identifier": "com.local.muse-desktop",
+  "build": {
+    "beforeDevCommand": "",
+    "devUrl": "https://muse.ai/",
+    "beforeBuildCommand": "",
+    "frontendDist": ""
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "deb"
+    ],
+    "icon": ["icons/icon.png"]
+  }
+}
